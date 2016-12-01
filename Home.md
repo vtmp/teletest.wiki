@@ -9,8 +9,5 @@ http://www.eevblog.com/forum/microcontrollers/lpc-812-max-arm-gcc-blinky/
 ## Serial Comm
 http://sigrok.org/wiki/Libserialport
 #### UART Cable
-5V - red
-TXD - orange
-RXD - yellow
-GND - black
+red(5V) - orange(TXD) - yellow(RXD) - black(GND)
 [data sheet](www.ftdichip.com/Documents/DataSheets/Cables/DS_C232HD_UART_CABLE.PDF)
